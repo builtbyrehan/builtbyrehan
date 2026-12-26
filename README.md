@@ -152,11 +152,11 @@ robot arms, verifies outcomes and attempts recovery.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake-dark.svg">
+      srcset="https://github.com/builtbyrehan/builtbyrehan/blob/output/github-snake-dark.svg?raw=true">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake.svg">
+      srcset="https://github.com/builtbyrehan/builtbyrehan/blob/output/github-snake.svg?raw=true">
     <img alt="Animated GitHub contribution snake"
-      src="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake-dark.svg"
+      src="https://github.com/builtbyrehan/builtbyrehan/blob/output/github-snake.svg?raw=true"
       width="100%">
   </picture>
 </p>
