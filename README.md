@@ -144,13 +144,22 @@ robot arms, verifies outcomes and attempts recovery.
 
 ---
 
+
 ### `04` ─ PLAYER ACTIVITY
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/39d353/builtbyrehan"
+    alt="GitHub Contribution Heatmap"
+    width="100%"
+  />
+</p>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=builtbyrehan&bg_color=0d1117&color=58a6ff&line=a78bfa&point=ffffff&area=true&hide_border=true" />
-
-</div>
+<p align="center">
+  <a href="https://github.com/builtbyrehan">
+    <img src="https://img.shields.io/badge/GitHub-View_Activity-238636?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
