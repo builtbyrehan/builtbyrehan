@@ -90,19 +90,57 @@ robot arms, verifies outcomes and attempts recovery.
 
 ### `03` ─ TECHNICAL ARSENAL
 
-<div align="center">
+#### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,git,github&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp,cs,c,php&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=database&logoColor=white" />
+</p>
 
-<br><br>
+#### Web Development
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-161B22?style=flat-square)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-161B22?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-161B22?style=flat-square)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-161B22?style=flat-square)
-![Robotics](https://img.shields.io/badge/Robotics-161B22?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" />
+</p>
 
-</div>
+#### Machine Learning & Deep Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
+</p>
+
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+#### Agentic AI & LLM Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-161B22?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-7C3AED?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Codex](https://img.shields.io/badge/Codex-161B22?style=for-the-badge)
+
+`Agentic AI` `RAG` `LLM Agents` `Multi-Agent Systems`
+`Tool Calling` `Prompt Engineering` `Agent Evaluation`
+`Vector Embeddings` `Semantic Search`
+
+#### Databases & Storage
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" />
+</p>
+
+#### Software Engineering & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux&theme=dark" />
+</p>
+
+`REST APIs` `Software Architecture` `Debugging`
+`Version Control` `Containerization`
 
 ---
 
