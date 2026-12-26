@@ -145,23 +145,24 @@ robot arms, verifies outcomes and attempts recovery.
 ---
 
 
+---
+
 ### `04` ─ PLAYER ACTIVITY
 
 <p align="center">
-  <img
-    src="https://ghchart.rshah.org/39d353/builtbyrehan"
-    alt="GitHub Contribution Heatmap"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/builtbyrehan">
-    <img src="https://img.shields.io/badge/GitHub-View_Activity-238636?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake.svg">
+    <img alt="Animated GitHub contribution snake"
+      src="https://raw.githubusercontent.com/builtbyrehan/builtbyrehan/output/github-snake-dark.svg"
+      width="100%">
+  </picture>
 </p>
 
 ---
+
 
 ### `05` ─ CURRENT QUEST
 
