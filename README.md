@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://github.com/builtbyrehan?tab=repositories">
-  <img src="./banner.gif" width="100%" alt="Rehan — Software Engineer | Press Start">
+  <img src="./rehan-neon.gif" width="100%" alt="Rehan — Software Engineer | Press Start">
 </a>
 
 <br>
